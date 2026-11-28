@@ -10,11 +10,11 @@
 
 </div>
 
-## 👋 Sobre mí
+## Sobre mí
 
 Estudio el **Grado en Inteligencia Artificial** en la **Universidad Carlos III de Madrid** (campus de Leganés) y estoy en segundo curso. Me gusta aprender programando proyectos propios y de clase. Busco **proyectos y prácticas** donde seguir aprendiendo.
 
-## 🛠️ Tecnologías
+## Tecnologías
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
@@ -24,21 +24,21 @@ Estudio el **Grado en Inteligencia Artificial** en la **Universidad Carlos III d
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
 </p>
 
-**📚 Estudiando:** Inteligencia Artificial · Aprendizaje automático
+**Estudiando:** Inteligencia Artificial · Aprendizaje automático
 
-## 🌍 Idiomas
+## Idiomas
 
 | Idioma | Nivel |
 |---|---|
-| 🇪🇸 Español | Nativo |
-| 🇬🇧 Inglés | C1 (Cambridge) |
+| Español | Nativo |
+| Inglés | C1 (Cambridge) |
 
-## 🎮 Proyectos
+## Proyectos
 
 <table>
   <tr>
     <td width="100%">
-      <h3><a href="https://github.com/100584680-cell/Final-project-Mario-game-and-watch">🍄 Mario Game &amp; Watch</a></h3>
+      <h3><a href="https://github.com/100584680-cell/Final-project-Mario-game-and-watch">Mario Game &amp; Watch</a></h3>
       <p>Recreación del clásico Game &amp; Watch de Mario en <b>Python con Pyxel</b>. Dos jugadores (Mario y Luigi), control por teclado y condición de fin de partida por fallos acumulados. Proyecto final de la universidad (diciembre 2025), hecho en pareja.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
@@ -48,7 +48,7 @@ Estudio el **Grado en Inteligencia Artificial** en la **Universidad Carlos III d
   </tr>
 </table>
 
-## 📫 Contacto
+## Contacto
 
 <p>
   <a href="https://www.linkedin.com/in/daniel-arnanz-ruano-834a93452/">
